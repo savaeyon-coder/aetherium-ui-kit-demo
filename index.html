@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aetherium UI Kit — Demo | SAVAELYON</title>
+<meta name="description" content="Demo di Aetherium UI Kit, kit di interfaccia fantasy-sci-fi per giochi e app di SAVAELYON: bottoni, pannelli, barre, toggle, 83 icone e sprite. Anteprime a bassa risoluzione con filigrana.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpolygon points='16,2 20,12 30,16 20,20 16,30 12,20 2,16 12,12' fill='%23E2B75A'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#0b0e24;--panel:#161b3d;--gold:#e2b75a;--goldhi:#fbe7a6;--cyan:#4fe3f2;--text:#f4f1ff;--muted:#b0b6d6}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1d2a5a 0%,var(--bg) 55%);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
+header{padding:48px 20px 24px;text-align:center}
+h1{font-family:Georgia,"Times New Roman",serif;letter-spacing:.08em;font-size:clamp(2rem,6vw,3.6rem);margin:0;color:var(--goldhi);text-shadow:0 2px 18px rgba(226,183,90,.35)}
+.sub{color:var(--muted);font-size:1.05rem;margin-top:8px}
+.badge{display:inline-block;margin-top:14px;padding:4px 14px;border:1px solid var(--gold);border-radius:999px;color:var(--gold);font-size:.85rem;letter-spacing:.06em}
+main{max-width:1180px;margin:0 auto;padding:0 20px 40px}
+section{margin-top:44px}
+h2{font-family:Georgia,"Times New Roman",serif;color:var(--gold);font-weight:normal;letter-spacing:.05em;border-bottom:1px solid rgba(226,183,90,.35);padding-bottom:8px}
+figure{margin:0;background:var(--panel);border:1px solid rgba(226,183,90,.35);border-radius:14px;padding:10px;overflow:hidden}
+figure img{display:block;width:100%;height:auto;border-radius:8px}
+figcaption{color:var(--muted);font-size:.9rem;padding:8px 4px 2px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+table{width:100%;border-collapse:collapse;background:var(--panel);border-radius:12px;overflow:hidden}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,.07)}
+th{color:var(--goldhi);font-weight:600}
+td.n{text-align:right;color:var(--cyan);font-variant-numeric:tabular-nums}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.card{background:var(--panel);border:1px solid rgba(226,183,90,.3);border-radius:14px;padding:18px 20px}
+.card h3{margin-top:0;color:var(--goldhi);font-weight:600}
+ul{padding-left:20px}
+.note{font-size:.92rem;color:var(--muted)}
+footer{border-top:1px solid rgba(226,183,90,.25);padding:24px 20px;text-align:center;color:var(--muted);font-size:.9rem}
+a{color:var(--cyan)}
+</style>
+</head>
+<body>
+<header>
+  <h1>AETHERIUM UI KIT</h1>
+  <div class="sub">Kit di interfaccia fantasy–sci-fi per giochi e app · Fantasy–sci-fi UI kit for games and apps</div>
+  <div class="badge">DEMO · SAVAELYON</div>
+</header>
+<main>
+  <section>
+    <figure>
+      <img src="img/preview-01-cover-1280x720.png" width="1280" height="720" alt="Anteprima generale di Aetherium UI Kit: pannello inventario, bottoni, personaggi, toggle e icone">
+      <figcaption>Anteprima generale / Overview. Immagini a bassa risoluzione con filigrana. / Low-resolution watermarked previews.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>Contenuto / Contents</h2>
+    <table>
+      <thead><tr><th>Elemento / Element</th><th style="text-align:right">Quantità / Count</th></tr></thead>
+      <tbody>
+        <tr><td>Bottoni rettangolari, 5 varianti × 4 stati (normal, hover, pressed, disabled) / Rectangular buttons, 5 variants × 4 states</td><td class="n">20</td></tr>
+        <tr><td>Bottoni rotondi, 2 varianti × 4 stati / Round buttons, 2 variants × 4 states</td><td class="n">8</td></tr>
+        <tr><td>Pannelli, cornici, slot, divisori, ribbon, cornice ritratto / Panels, frames, slots, dividers, ribbon, portrait frame</td><td class="n">16</td></tr>
+        <tr><td>Barre di progresso (track + 5 riempimenti) e slider (track, fill, knob) / Progress bars and slider parts</td><td class="n">9</td></tr>
+        <tr><td>Toggle, checkbox, radio, tab / Toggles, checkboxes, radios, tabs</td><td class="n">11</td></tr>
+        <tr><td>Icone / Icons</td><td class="n">83</td></tr>
+        <tr><td>Sprite: 4 personaggi + 12 oggetti / Sprites: 4 characters + 12 items</td><td class="n">16</td></tr>
+        <tr><td><strong>Totale elementi / Total elements</strong></td><td class="n"><strong>163</strong></td></tr>
+      </tbody>
+    </table>
+    <p class="note">Formati del pacchetto completo / Full pack formats: sorgenti SVG + PNG @1x, @2x, @4x con trasparenza, 2 sprite sheet con atlas JSON, README IT/EN, licenza commerciale. / SVG sources + PNG @1x, @2x, @4x with transparency, 2 sprite sheets with JSON atlas, IT/EN README, commercial license.</p>
+  </section>
+
+  <section>
+    <h2>Stati dei bottoni / Button states</h2>
+    <div class="grid2">
+      <figure><img src="img/preview-03-button-states-1280x720.png" width="1280" height="720" alt="Griglia degli stati dei bottoni"><figcaption>Normal · Hover · Pressed · Disabled</figcaption></figure>
+      <figure><img src="img/buttons-preview.png" width="810" height="370" alt="Bottoni a risoluzione 1x"><figcaption>Bottoni @1x / Buttons @1x</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Icone / Icons (83)</h2>
+    <div class="grid2">
+      <figure><img src="img/preview-02-icons-1080x1080.png" width="1080" height="1080" alt="Raccolta di icone"></figure>
+      <figure><img src="img/icons_sheet-preview.png" width="794" height="464" alt="Sprite sheet delle icone"><figcaption>Sprite sheet icone @1x / Icons sprite sheet @1x</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Pannelli, controlli e sprite / Panels, controls and sprites</h2>
+    <div class="grid2">
+      <figure><img src="img/preview-04-panels-sprites-1280x720.png" width="1280" height="720" alt="Pannelli, dialoghi, controlli e personaggi"></figure>
+      <figure><img src="img/sprites_sheet-preview.png" width="1042" height="262" alt="Sprite sheet di personaggi e oggetti"><figcaption>Sprite sheet personaggi e oggetti @1x / Characters and items sprite sheet @1x</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Licenza / License</h2>
+    <div class="cols">
+      <div class="card">
+        <h3>Italiano</h3>
+        <ul>
+          <li>Uso in un numero illimitato di progetti personali e commerciali, inclusi giochi e app in vendita.</li>
+          <li>Modifica consentita.</li>
+          <li>Vietata la rivendita o ridistribuzione degli asset da soli o come pacchetto di asset concorrente.</li>
+          <li>Nessuna garanzia.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>English</h3>
+        <ul>
+          <li>Use in unlimited personal and commercial projects, including games and apps you sell.</li>
+          <li>Modification allowed.</li>
+          <li>No resale or redistribution of the assets standalone or as a competing asset pack.</li>
+          <li>No warranty.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">Tutti gli elementi sono originali, realizzati da SAVAELYON. Questa pagina mostra solo anteprime dimostrative: i sorgenti SVG e i file ad alta risoluzione non sono inclusi. / All elements are original, made by SAVAELYON. This page only shows demo previews: SVG sources and high-resolution files are not included.</p>
+  </section>
+</main>
+<footer>© SAVAELYON · Aetherium UI Kit v1.0 · Demo</footer>
+</body>
+</html>
