@@ -1,0 +1,31 @@
+name: Decode demo preview PNGs
+on:
+  push:
+    branches: [main]
+    paths:
+      - "b64/**"
+      - ".github/workflows/decode-previews.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  decode:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode base64 previews into PNG files
+        run: |
+          mkdir -p img
+          for f in b64/*.b64.txt; do
+            base64 -d "$f" > "img/$(basename "$f" .b64.txt)"
+          done
+          ls -la img
+          file img/*
+      - name: Commit decoded PNGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add img
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "Decode watermarked demo preview PNGs"
+          git push
